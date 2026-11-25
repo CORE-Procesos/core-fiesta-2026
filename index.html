@@ -1,24 +1,23 @@
-<!doctype html>
-<html lang="es-AR">
+<!DOCTYPE html>
+<html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CORE FEST 2026 | CORE</title>
 <meta name="theme-color" content="#161616">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="icon" type="image/png" sizes="256x256" href="/favicon.png">
-<link rel="apple-touch-icon" href="/favicon.png">
-<title>CORE FEST!</title>
-<meta name="description" content="CORE tiene algo especial para celebrar. Abrí la invitación.">
+<meta name="description" content="CORE FEST 2026 · Jueves 10 de diciembre · La Fernetería, Palermo Soho.">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="CORE">
+<meta property="og:title" content="CORE FEST 2026">
+<meta property="og:description" content="¡Ya falta poco! Descubrí todos los detalles de CORE FEST.">
 <meta property="og:url" content="https://core-fiesta-2026.onrender.com/">
-<meta property="og:title" content="CORE FEST!">
-<meta property="og:description" content="Tenemos algo para compartir con vos. Abrí la invitación.">
 <meta property="og:image" content="https://core-fiesta-2026.onrender.com/preview-core.png?v=2">
-<meta property="og:image:type" content="image/png">
 <meta property="og:image:secure_url" content="https://core-fiesta-2026.onrender.com/preview-core.png?v=2">
-<meta property="og:image:alt" content="CORE, invitación especial">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,78 +26,241 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#161616;--ink:#f7f7f7;--muted:#b2aaa8;--orange:#FF5C33;box-sizing:border-box;color-scheme:dark}
-*,*:before,*:after{box-sizing:inherit}
-html{min-height:100%;background:var(--bg)}
-body{margin:0;min-height:100dvh;overflow-x:hidden;color:var(--ink);font-family:Roboto,Arial,sans-serif;text-align:center;background:radial-gradient(ellipse 75% 48% at 50% 38%,#492116 0%,#211916 46%,var(--bg) 100%)}
-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-main{position:relative;z-index:1;max-width:700px;margin:auto;padding:clamp(40px,7vw,68px) 22px 55px}
-.logo{font-size:clamp(26px,5vw,35px);font-weight:800;letter-spacing:.4em;padding-left:.4em;margin:0 0 34px}
-h1{font-size:clamp(36px,9vw,66px);font-weight:900;text-transform:uppercase;line-height:1.02;margin:0 0 10px}
-.date{color:var(--orange);font-size:clamp(104px,30vw,204px);font-weight:900;line-height:1.03;letter-spacing:-.075em;margin:0 0 8px;padding-right:.075em}
-.when{font-size:clamp(19px,5.4vw,29px);font-weight:800;text-transform:uppercase;margin:0 0 30px}
-.lead{font-size:clamp(19px,4.5vw,24px);font-weight:700;line-height:1.4;max-width:560px;margin:0 auto 18px}
-.copy{font-size:clamp(16px,3.7vw,19px);line-height:1.55;max-width:570px;margin:0 auto 20px;color:#ddd6d3}
-.more{font-size:clamp(15px,3.8vw,18px);font-weight:500;margin:0 auto 27px}
-.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:455px;margin:28px auto}
-.unit{background:var(--orange);color:#20120d;border-radius:13px;padding:14px 4px 11px}
-.num{display:block;font-size:clamp(28px,7vw,48px);font-weight:900;font-variant-numeric:tabular-nums;line-height:1}
-.lbl{display:block;font-size:clamp(11px,3vw,14px);font-weight:600;margin-top:6px}
-.done{display:none;color:var(--orange);font-weight:800;font-size:clamp(24px,6vw,35px);margin:28px 0}
-.actions{margin:27px auto 0;display:flex;justify-content:center}
-.calendar{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:14px;padding:17px 25px;background:var(--orange);color:#1c100c;text-decoration:none;font-family:inherit;font-size:clamp(16px,4vw,19px);font-weight:800;min-height:56px;box-shadow:0 12px 32px #ff5c3330;transition:transform .2s ease,background .2s ease}
-.calendar:hover{transform:translateY(-2px);background:#ff7956}.calendar:focus-visible{outline:3px solid white;outline-offset:4px}
-.calendar svg{width:22px;height:22px;flex-shrink:0}
-.note{font-size:12px;color:var(--muted);margin:14px auto 0;max-width:420px}
-@media(max-width:420px){main{padding-left:15px;padding-right:15px}.logo{margin-bottom:30px}.unit{border-radius:10px}.calendar{width:100%;max-width:380px}}
-@media(prefers-reduced-motion:reduce){.calendar{transition:none}}
+/* VOICE occasion: a warm year-end party, honest and close, not loud
+   IDEA an entry ticket for the night: main body with the essentials, a torn-off stub with the time
+   PICTURE the ticket itself, large, with perforation, stub and a countdown printed on the stub
+   COLOUR CORE black #161616 field to the edges, white ticket paper, one coral accent for times and actions
+   TYPE Roboto for display, Archivo for text
+   LAYOUT ticket across the top band; below, message, sede closing times in two columns, then three "antes de ir" panels; phone stacks the stub under the ticket */
+:root{color-scheme:dark;--bg:#161616;--ink:#f4f2ee;--paper:#fbfaf7;--pink:#111;--muted:#a9a6a0;--accent:#FF5C33;--line:#2b2b2b;--soft:#1f1f1f}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Roboto,system-ui,-apple-system,Segoe UI,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+#fw{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0 0}
+.logo{font:24px/1 "Roboto",Arial,sans-serif;letter-spacing:-.02em}
+.when{color:var(--muted);font-size:14px}
+.hero{padding:28px 0 56px}
+.hello{font:clamp(34px,6vw,56px)/1.05 "Roboto",Arial,sans-serif;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 28px;max-width:60ch;font-size:17px}
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) 260px;background:var(--paper);color:#161616;border-radius:18px;position:relative;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.main{padding:clamp(22px,4vw,40px);border-right:2px dashed #cfcac2;position:relative}
+.ticket::before,.ticket::after{content:"";position:absolute;right:251px;width:18px;height:18px;border-radius:50%;background:var(--bg)}
+.ticket::before{top:-9px}
+.ticket::after{bottom:-9px}
+.tag{display:inline-block;background:#161616;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px}
+.name{font:clamp(46px,9vw,92px)/.95 "Roboto",Arial,sans-serif;letter-spacing:-.03em;margin:14px 0 6px}
+.date{font:clamp(22px,3.4vw,30px)/1.15 "Roboto",Arial,sans-serif;margin:0}
+.place{margin:18px 0 0;font-size:17px}
+.place b{display:block;font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 0}
+.fact{border-top:2px solid #161616;padding-top:8px}
+.fact small{display:block;color:#6d6a65;font-size:13px}
+.fact strong{font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid #161616;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.solid{background:#161616;color:#fff}
+.btn.accent{background:var(--accent);border-color:var(--accent);color:#161616}
+.btn svg{width:18px;height:18px;flex:none}
+.stub{padding:clamp(22px,3vw,32px) 24px;display:flex;flex-direction:column;justify-content:center;gap:22px;text-align:center}
+.stub small{color:#6d6a65;font-size:13px;display:block}
+.big{font:56px/1 "Roboto",Arial,sans-serif;letter-spacing:-.03em;color:var(--accent);white-space:nowrap}
+.big + p{margin:6px 0 0;font-size:14px}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.cd div{background:#161616;color:#fff;border-radius:10px;padding:8px 2px}
+.cd b{display:block;font:22px/1.1 "Roboto",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.cd span{font-size:11px;color:#bdbab4}
+.bar{display:flex;gap:3px;justify-content:center;height:34px}
+.bar i{display:block;width:3px;background:#161616}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font:clamp(26px,4vw,36px)/1.1 "Roboto",Arial,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.msg{max-width:720px}
+.msg .rule{background:var(--soft);border-left:4px solid var(--accent);border-radius:10px;padding:14px 16px}
+.msg p{margin:0 0 12px;font-size:17px;max-width:62ch}
+.arrive{background:var(--soft);border-radius:16px;padding:22px}
+.arrive .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.arrive .row:last-child{border-bottom:0}
+.arrive time{font:22px/1 "Roboto",Arial,sans-serif;color:var(--accent);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.col{background:var(--soft);border-radius:16px;padding:22px}
+.col header{padding:0 0 12px;margin-bottom:12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.col h3{margin:0;font-size:17px}
+.col .hr{font:30px/1 "Roboto",Arial,sans-serif;color:var(--accent);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{background:#2a2a2a;border-radius:99px;padding:6px 12px;font-size:14px}
+.note{color:var(--muted);font-size:14px;margin:14px 0 0}
+.todo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.card{background:var(--paper);color:#161616;border-radius:16px;padding:24px 22px;display:flex;flex-direction:column;gap:10px;text-align:center;align-items:center}
+.card h3{margin:0;font:22px/1.15 "Roboto",Arial,sans-serif;text-wrap:balance;min-height:2.3em;display:flex;align-items:center}
+.card p{margin:0;color:#45423e}
+.card .btn{margin-top:auto;align-self:center}
+.card .due{font-weight:700;color:#161616}
+.card .due em{font-style:normal;white-space:nowrap;background:var(--accent);padding:1px 6px;border-radius:6px}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}
+footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:760px){
+.ticket{grid-template-columns:minmax(0,1fr)}
+.main{border-right:0;border-bottom:2px dashed #cfcac2}
+.ticket::before,.ticket::after{right:auto;top:auto;bottom:auto}
+.ticket::before{left:-9px;top:calc(100% - var(--stubh,330px) - 9px)}
+.ticket::after{right:-9px;left:auto;top:calc(100% - var(--stubh,330px) - 9px)}
+.msg,.cols,.todo{grid-template-columns:minmax(0,1fr)}
+.msg{gap:20px}
+.facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+/* Ajustes de identidad, accesibilidad y disposición móvil */
+.logo,.hello,.name,.date,h2,.big,.cd b,.col .hr,.arrive time{font-weight:900}
+.card h3{font-weight:800}
+.btn{font-weight:800}
+@media(max-width:480px){.hero{padding:24px 0 36px}.ticket{border-radius:15px}.main{padding:22px 18px}.name{font-size:clamp(42px,12vw,68px)}.facts{gap:8px}.fact strong{font-size:14px}.fact small{font-size:12px}.btns{flex-direction:column}.btns .btn{justify-content:center}.stub{gap:16px}.col{padding:18px}.card{padding:22px 18px}}
 </style>
 </head>
 <body>
-<canvas id="confetti" aria-hidden="true"></canvas>
-<main>
-<p class="logo">CORE</p>
-<h1>¡Reserva tu lugar!</h1>
-<p class="date" aria-label="10 de diciembre">10/12</p>
-<p class="when">Jueves 10 de diciembre</p>
-<p class="lead">¡Se viene la fiesta de fin de año y queremos festejarlo con todos ustedes!</p>
-<p class="copy">Vayan reservando un lugarcito en sus agendas porque se viene una gran oportunidad para encontrarnos, brindar y celebrar juntos todo lo vivido durante este año.</p>
-<p class="more">Pronto estaremos enviando más información.</p>
-<div class="count" id="count" role="timer" aria-label="Cuenta regresiva para la fiesta">
- <div class="unit"><span class="num" id="days">--</span><span class="lbl">días</span></div>
- <div class="unit"><span class="num" id="hours">--</span><span class="lbl">horas</span></div>
- <div class="unit"><span class="num" id="minutes">--</span><span class="lbl">min</span></div>
- <div class="unit"><span class="num" id="seconds">--</span><span class="lbl">seg</span></div>
+<canvas id="fw" aria-hidden="true"></canvas>
+<div class="wrap">
+<header><span class="logo">CORE</span></header>
+
+<div class="hero">
+<h1 class="hello">¡Ya falta poco!</h1>
+
+<article class="ticket" id="ticket" aria-label="Entrada CORE FEST 2026">
+<div class="main">
+<span class="tag">TU ENTRADA</span>
+<div class="name">CORE FEST</div>
+<p class="date">Jueves 10 de diciembre</p>
+<p class="place"><b>La Fernetería</b>Serrano 1349, Palermo Soho, CABA</p>
+<div class="facts">
+<div class="fact"><small>Ingreso desde</small><strong>21:00 hs</strong></div>
+<div class="fact"><small>Cierre</small><strong>00:00 hs</strong></div>
+<div class="fact"><small>Dress code</small><strong>Elegante sport</strong></div>
 </div>
-<p id="done" class="done"></p>
-<div class="actions">
- <a id="calendar" class="calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Fiesta%20de%20fin%20de%20a%C3%B1o%20CORE&amp;dates=20261210%2F20261211&amp;details=Pronto%20compartiremos%20el%20horario%20y%20el%20lugar%20del%20evento." target="_blank" rel="noopener noreferrer" aria-label="Abrir Google Calendar para agregar la fiesta">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg>
-  Agregar al calendario
- </a>
+<div class="btns">
+<a class="btn solid" id="maps" href="https://www.google.com/maps/search/?api=1&query=La%20Ferneter%C3%ADa%2C%20Serrano%201349%2C%20Buenos%20Aires&query_place_id=ChIJWdSQvIm1vJURPz9lrNP5reQ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Cómo llegar</a>
+<a class="btn" id="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=CORE%20FEST%202026&dates=20261210T210000/20261211T000000&ctz=America/Argentina/Buenos_Aires&location=La%20Ferneter%C3%ADa%2C%20Serrano%201349%2C%20Palermo%20Soho%2C%20CABA&details=Ingreso%20desde%20las%2021%20hs.%20Dress%20code%3A%20elegante%20sport." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar</a>
 </div>
-<p class="note">Se abrirá Google Calendar con el 10 de diciembre seleccionado como día completo. Podés confirmar o editar el evento antes de guardarlo.</p>
-</main>
+</div>
+<div class="stub" id="stub">
+<div><small>Faltan</small>
+<div class="cd" aria-live="polite"><div><b id="d">--</b><span>días</span></div><div><b id="h">--</b><span>horas</span></div><div><b id="m">--</b><span>min</span></div><div><b id="s">--</b><span>seg</span></div></div></div>
+<div class="bar" id="bar" aria-hidden="true"></div>
+</div>
+</article>
+</div>
+
+<section>
+<div class="msg">
+<div>
+<h2>Una noche para volver a encontrarnos</h2>
+<p>Este año queremos cerrar juntos, brindar y celebrar a cada persona que hace CORE todos los días. Cada persona es parte de lo que construimos, y queremos celebrarlo juntos.</p>
+<p>Para que todos podamos llegar a tiempo y disfrutar la noche desde el primer brindis, organizamos los horarios de salida según la cercanía de cada sede con La Fernetería. ¡Así arrancamos la noche todos juntos!</p>
+</div>
+</div>
+
+<div class="cols">
+<div class="col">
+<header><h3>Si asistís, te retirás a las</h3><span class="hr">21:00</span></header>
+<ul class="chips" id="g1"></ul>
+<p class="note">Sedes más cercanas a La Fernetería.</p>
+</div>
+<div class="col">
+<header><h3>Si asistís, te retirás a las</h3><span class="hr">20:00</span></header>
+<ul class="chips" id="g2"></ul>
+<p class="note">Sedes más lejanas: salen un rato antes para llegar con tiempo.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Antes de ir</h2>
+<div class="todo">
+<div class="card">
+<h3>Confirmá tu asistencia</h3>
+<p class="due">Tenés tiempo hasta el <em>viernes 27/11</em>.</p>
+<p>Contanos si venís y si tenés alguna restricción alimentaria, así preparamos todo para vos.</p>
+<a class="btn accent" id="form" href="https://docs.google.com/forms/d/1Bx_Zi3g23PJdCvNr5XgpoyzxvhZF5Ugo9OuL4dHwAsA/viewform" target="_blank" rel="noopener">Confirmar asistencia</a>
+</div>
+<div class="card">
+<h3>Dress code: elegante sport</h3>
+<p>Arreglados pero cómodos, para bailar toda la noche. Pronto te mandamos algunas ideas de looks para inspirarte.</p>
+</div>
+<div class="card">
+<h3>Sé parte de la playlist</h3>
+<p>Sumá las canciones que sabés que no pueden faltar. ¡Que suene tu tema esa noche!</p>
+<a class="btn solid" id="playlist" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7-.6 10 1M7.5 13c3-.8 6-.4 8.5.9M8 16.3c2.4-.6 4.7-.3 6.8.7"/></svg><span>Sumar canciones</span></a>
+</div>
+</div>
+</section>
+
+</div>
+
 <script>
-(()=>{
- const target=Date.parse('2026-12-10T00:00:00-03:00');
- const end=Date.parse('2026-12-11T00:00:00-03:00');
- const ids=['days','hours','minutes','seconds'].map(id=>document.getElementById(id));
- const count=document.getElementById('count');const done=document.getElementById('done');
- const pad=n=>String(n).padStart(2,'0');
- function tick(){const now=Date.now(),delta=target-now;if(delta<=0){count.style.display='none';done.style.display='block';done.textContent=now<end?'¡Hoy es la fiesta!':'¡Gracias por celebrar con nosotros!';return}
- const s=Math.floor(delta/1000);[Math.floor(s/86400),pad(Math.floor((s%86400)/3600)),pad(Math.floor((s%3600)/60)),pad(s%60)].forEach((v,i)=>ids[i].textContent=v)}
- tick();setInterval(tick,1000);
- const canvas=document.getElementById('confetti'),ctx=canvas.getContext('2d');if(!ctx)return;
- const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- const palette=['#FF5C33','#FF5C33','#f5f5f5','#a8a8a8','#ff906f'];
- let W=0,H=0,flakes=[];const number=85;
- function particle(y){return{x:Math.random()*W,y,w:3+Math.random()*7,h:5+Math.random()*10,speed:.65+Math.random()*1.8,drift:(Math.random()-.5)*.6,angle:Math.random()*Math.PI*2,spin:(Math.random()-.5)*.065,color:palette[Math.floor(Math.random()*palette.length)],alpha:.5+Math.random()*.4}}
- function resize(){const dpr=Math.min(window.devicePixelRatio||1,2);W=window.innerWidth;H=window.innerHeight;canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);flakes=Array.from({length:number},()=>particle(Math.random()*H))}
- window.addEventListener('resize',resize,{passive:true});resize();
- function draw(){ctx.clearRect(0,0,W,H);for(const f of flakes){ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.angle);ctx.globalAlpha=f.alpha;ctx.fillStyle=f.color;ctx.fillRect(-f.w/2,-f.h/2,f.w,f.h);ctx.restore();if(!reduce){f.y+=f.speed;f.x+=f.drift+Math.sin(f.y*.012)*.22;f.angle+=f.spin;if(f.y>H+20)Object.assign(f,particle(-20));if(f.x< -25)f.x=W+20;if(f.x>W+25)f.x=-20}}if(!reduce)requestAnimationFrame(draw)}
- draw();
-})();
+{
+const PLAYLIST_URL = "https://open.spotify.com/playlist/3BeWIZWjsb4s5CK8aJW2aL";
+const g1 = ["Scalabrini","Soho","Colegiales","Almagro","Santa Fe","Carranza","Parque Centenario","Cañitas","Juncal","Mansilla","Palermo Chico","Parral","Gutiérrez","Barrio Norte"];
+const g2 = ["Caballito","Recoleta (Montevideo)","Triunvirato","Holmberg","Directorio","Cabildo","Coghlan","Arribeños","Villa Urquiza","Mosconi","Olivos","Martínez"];
+const fill = (id, list) => { const ul = document.getElementById(id); list.forEach(n => { const li = document.createElement("li"); li.textContent = n; ul.appendChild(li); }); };
+fill("g1", g1); fill("g2", g2);
+
+const pl = document.getElementById("playlist");
+if (PLAYLIST_URL) { pl.href = PLAYLIST_URL; }
+else { pl.setAttribute("aria-disabled", "true"); pl.querySelector("span").textContent = "Enlace muy pronto"; pl.removeAttribute("href"); }
+
+const bar = document.getElementById("bar");
+let seed = 1012;
+for (let i = 0; i < 34; i++) { seed = seed * 16807 % 2147483647; const w = 1 + seed % 4; const b = document.createElement("i"); b.style.width = w + "px"; bar.appendChild(b); }
+
+const target = new Date("2026-12-10T21:00:00-03:00").getTime();
+const el = { d: document.getElementById("d"), h: document.getElementById("h"), m: document.getElementById("m"), s: document.getElementById("s") };
+const pad = n => String(n).padStart(2, "0");
+const tick = () => {
+  let t = Math.max(0, target - Date.now());
+  const d = Math.floor(t / 864e5); t -= d * 864e5;
+  const h = Math.floor(t / 36e5); t -= h * 36e5;
+  const m = Math.floor(t / 6e4); t -= m * 6e4;
+  const s = Math.floor(t / 1e3);
+  el.d.textContent = d; el.h.textContent = pad(h); el.m.textContent = pad(m); el.s.textContent = pad(s);
+};
+tick(); setInterval(tick, 1000);
+
+const stub = document.getElementById("stub"), ticket = document.getElementById("ticket");
+const setStub = () => ticket.style.setProperty("--stubh", stub.offsetHeight + "px");
+const ro = new ResizeObserver(setStub); ro.observe(stub);
+const cv = document.getElementById("fw"), cx = cv.getContext("2d");
+if (cx) {
+  const palette = ["#FF5C33", "#FF5C33", "#FFFFFF", "#B2AAA8", "#FF9378"];
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W = 0, H = 0, pieces = [];
+  const rnd = (a,b) => a + Math.random() * (b-a);
+  const create = (y) => ({x:rnd(0,W),y,w:rnd(3,9),h:rnd(5,13),vy:rnd(.65,1.8),vx:rnd(-.42,.42),rot:rnd(0,Math.PI*2),spin:rnd(-.045,.045),alpha:rnd(.45,.9),color:palette[Math.floor(rnd(0,palette.length))]});
+  const resize = () => {
+    const dpr = Math.min(2,window.devicePixelRatio||1);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = Math.round(W*dpr); cv.height = Math.round(H*dpr);
+    cx.setTransform(dpr,0,0,dpr,0,0);
+    pieces = Array.from({length: Math.min(110,Math.max(55,Math.round(W/13)))},()=>create(rnd(0,H)));
+  };
+  window.addEventListener("resize",resize,{passive:true}); resize();
+  function paint(){
+    cx.clearRect(0,0,W,H);
+    for (const p of pieces){
+      cx.save();cx.translate(p.x,p.y);cx.rotate(p.rot);cx.globalAlpha=p.alpha;
+      cx.fillStyle=p.color;cx.fillRect(-p.w/2,-p.h/2,p.w,p.h);cx.restore();
+      if(!reduce){p.y+=p.vy;p.x+=p.vx+Math.sin(p.y*.012)*.18;p.rot+=p.spin;
+        if(p.y>H+20)Object.assign(p,create(-20));
+        if(p.x>W+20)p.x=-20;if(p.x< -20)p.x=W+20;
+      }
+    }
+    if(!reduce)requestAnimationFrame(paint);
+  }
+  paint();
+}
+}
 </script>
 </body>
 </html>
